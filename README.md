@@ -1,4 +1,4 @@
-# A-nado-li?
+# Do you really need it?
 The app will help fight procrastination and doomscrolling. Before entering any app, a full-screen pop-up appears for 30 seconds that cannot be dismissed. In the settings, you can change which apps the full-screen overlay closes over.
 
 30 seconds is enough for a person to lose the urge to impulsively pick up their phone.
