@@ -7,3 +7,6 @@ Enjoy using it.
 
 # LICENSE
 All rights reserved. This software is provided for personal, non-commercial use only. Commercial use, redistribution, modification, or inclusion in any commercial product is strictly prohibited without explicit written permission from the author.
+
+# DISCLAIMER
+This software is provided "as is", without warranty of any kind, express or implied. The author assumes no liability whatsoever for the product, any errors, problems, or failures arising from its use. Any and all responsibility lies solely with the user.
